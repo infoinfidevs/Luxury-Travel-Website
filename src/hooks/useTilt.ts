@@ -27,8 +27,7 @@ export function useTilt<T extends HTMLElement>(
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    el.style.transformPerspective = '1100px';
-    el.style.transformStyle = 'preserve-3d';
+    gsap.set(el, { transformPerspective: 1100, transformStyle: 'preserve-3d' });
     rxToRef.current = gsap.quickTo(el, 'rotationX', {
       duration: 0.5,
       ease: 'power3.out',
