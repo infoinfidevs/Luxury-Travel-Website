@@ -239,8 +239,8 @@
   /* === Glass Surfaces === */
   .liquid-glass {
     background: var(--bg-panel);
-    backdrop-filter: blur(40px) saturate(160%) brightness(1.05);
-    -webkit-backdrop-filter: blur(40px) saturate(160%) brightness(1.05);
+    backdrop-filter: blur(12px) saturate(160%) brightness(1.05);
+    -webkit-backdrop-filter: blur(12px) saturate(160%) brightness(1.05);
     border: 1px solid var(--border-subtle);
     box-shadow: var(--shadow-panel);
     position: relative;
@@ -285,8 +285,8 @@
 
   .liquid-glass-strong {
     background: rgba(255, 255, 255, 0.08);
-    backdrop-filter: blur(20px) saturate(180%);
-    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    backdrop-filter: blur(10px) saturate(180%);
+    -webkit-backdrop-filter: blur(10px) saturate(180%);
     border: 1px solid rgba(255, 255, 255, 0.14);
     box-shadow: 0 8px 28px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.1);
   }
@@ -294,8 +294,8 @@
   /* Floating navbar pill — heavier blur, deeper inner shine */
   .nav-glass {
     background: rgba(15, 15, 18, 0.45);
-    backdrop-filter: blur(28px) saturate(180%) brightness(1.08);
-    -webkit-backdrop-filter: blur(28px) saturate(180%) brightness(1.08);
+    backdrop-filter: blur(12px) saturate(180%) brightness(1.08);
+    -webkit-backdrop-filter: blur(12px) saturate(180%) brightness(1.08);
     border: 1px solid rgba(255, 255, 255, 0.09);
     box-shadow: var(--shadow-nav);
     position: relative;

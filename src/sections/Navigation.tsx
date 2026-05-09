@@ -17,9 +17,11 @@ const navLinks: NavLink[] = [
 export default function Navigation() {
   const [scrolled, setScrolled] = useState(false);
   const [activeId, setActiveId] = useState<string | null>(null);
-  const [scrollProgress, setScrollProgress] = useState(0);
   const [mobileOpen, setMobileOpen] = useState(false);
   const navRef = useRef<HTMLDivElement>(null);
+  const progressRef = useRef<HTMLSpanElement>(null);
+  const scrolledRef = useRef(false);
+  const activeIdRef = useRef<string | null>(null);
   const location = useLocation();
   const navigate = useNavigate();
 
@@ -29,27 +31,45 @@ export default function Navigation() {
       (l as { id: string }).id
     );
 
+    let ticking = false;
+
     const handleScroll = () => {
-      const y = window.scrollY;
-      setScrolled(y > 60);
+      if (!ticking) {
+        window.requestAnimationFrame(() => {
+          const y = window.scrollY;
+          const isScrolled = y > 60;
+          if (scrolledRef.current !== isScrolled) {
+            scrolledRef.current = isScrolled;
+            setScrolled(isScrolled);
+          }
 
-      const docHeight =
-        document.documentElement.scrollHeight - window.innerHeight;
-      setScrollProgress(docHeight > 0 ? Math.min(1, y / docHeight) : 0);
+          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          const progress = docHeight > 0 ? Math.min(1, y / docHeight) : 0;
+          if (progressRef.current) {
+            progressRef.current.style.width = `${Math.max(0, progress * 76)}%`;
+          }
 
-      // Find the section closest to viewport top + 25% offset
-      const offset = window.innerHeight * 0.25;
-      let current: string | null = null;
-      for (const id of sectionIds) {
-        const el = document.getElementById(id);
-        if (!el) continue;
-        const rect = el.getBoundingClientRect();
-        if (rect.top - offset <= 0 && rect.bottom - offset > 0) {
-          current = id;
-          break;
-        }
+          // Find the section closest to viewport top + 25% offset
+          const offset = window.innerHeight * 0.25;
+          let current: string | null = null;
+          for (const id of sectionIds) {
+            const el = document.getElementById(id);
+            if (!el) continue;
+            const rect = el.getBoundingClientRect();
+            if (rect.top - offset <= 0 && rect.bottom - offset > 0) {
+              current = id;
+              break;
+            }
+          }
+          if (activeIdRef.current !== current) {
+            activeIdRef.current = current;
+            setActiveId(current);
+          }
+
+          ticking = false;
+        });
+        ticking = true;
       }
-      setActiveId(current);
     };
 
     handleScroll();
@@ -272,18 +292,19 @@ export default function Navigation() {
             }}
           />
           <span
+            ref={progressRef}
             className="absolute pointer-events-none"
             style={{
               left: '12%',
               bottom: '-1px',
               height: '1px',
-              width: `${Math.max(0, scrollProgress * 76)}%`,
+              width: '0%',
               background:
                 'linear-gradient(90deg, var(--accent-warm-bright), rgba(232, 194, 154, 0.2))',
               boxShadow: '0 0 8px rgba(232, 194, 154, 0.7)',
               opacity: scrolled ? 1 : 0,
               transition:
-                'opacity 0.7s var(--ease-luxury), width 0.2s linear',
+                'opacity 0.7s var(--ease-luxury)',
             }}
           />
         </nav>
