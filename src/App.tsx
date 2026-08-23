@@ -6,6 +6,8 @@ import CustomCursor from './sections/CustomCursor';
 import Home from './pages/Home';
 import Pricing from './pages/Pricing';
 
+import Watermark from './components/Watermark';
+
 function LoadingScreen({ onComplete }: { onComplete: () => void }) {
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -110,6 +112,7 @@ export default function App() {
       <ScrollToTop />
       <CustomCursor />
       <Navigation />
+      <Watermark />
       <main className="relative">
         <Routes>
           <Route path="/" element={<Home />} />

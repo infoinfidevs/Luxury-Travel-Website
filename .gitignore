@@ -27,3 +27,5 @@ dist-ssr
 app.rar
 public/images/logo-backup.png
 public/images/logo-gold.png
+
+.vercel
