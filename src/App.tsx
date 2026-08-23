@@ -41,7 +41,7 @@ function LoadingScreen({ onComplete }: { onComplete: () => void }) {
             animation: 'ambientPulse 1.6s ease-in-out infinite',
           }}
         >
-          Vistara
+          Aetheria
         </div>
         <div
           className="relative"

@@ -159,7 +159,7 @@ export default function Navigation() {
         <button
           onClick={handleLogo}
           className="pointer-events-auto inline-flex items-center group"
-          aria-label="Vistara Journeys home"
+          aria-label="Aetheria Journeys home"
           style={{
             transition: 'transform 0.6s var(--ease-luxury)',
           }}
@@ -168,20 +168,20 @@ export default function Navigation() {
             if (img) {
               img.style.transform = 'scale(1.04)';
               img.style.filter =
-                'drop-shadow(0 6px 28px rgba(212, 165, 116, 0.45))';
+                'drop-shadow(0 6px 32px rgba(212, 165, 116, 0.65))';
             }
           }}
           onMouseLeave={(e) => {
             const img = e.currentTarget.querySelector('img');
             if (img) {
               img.style.transform = 'scale(1)';
-              img.style.filter = 'drop-shadow(0 4px 18px rgba(0, 0, 0, 0.5))';
+              img.style.filter = 'drop-shadow(0 4px 22px rgba(212, 165, 116, 0.35))';
             }
           }}
         >
           <img
             src="/images/logo.png"
-            alt="Vistara Journeys"
+            alt="Aetheria Journeys"
             style={{
               height: scrolled
                 ? 'clamp(54px, 5.4vw, 72px)'
@@ -189,7 +189,7 @@ export default function Navigation() {
               width: 'auto',
               display: 'block',
               userSelect: 'none',
-              filter: 'drop-shadow(0 4px 18px rgba(0, 0, 0, 0.5))',
+              filter: 'drop-shadow(0 4px 22px rgba(212, 165, 116, 0.35))',
               transition:
                 'height 0.7s var(--ease-luxury), transform 0.6s var(--ease-luxury), filter 0.6s var(--ease-luxury)',
             }}

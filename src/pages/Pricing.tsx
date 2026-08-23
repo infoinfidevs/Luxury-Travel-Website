@@ -22,87 +22,87 @@ type Plan = {
 
 const plans: Plan[] = [
   {
-    name: 'Voyager',
-    tagline: 'For the curious traveler',
-    price: '€1,890',
+    name: 'Voyager Suite',
+    tagline: 'For the curious explorer',
+    price: '$2,850',
     cadence: 'per journey',
     description:
-      'A taste of Vistara. Curated single-route departures with our signature service.',
+      'A taste of Aetheria. Curated single-route departures with our signature service.',
     features: [
-      'One curated route',
-      'Premium cabin seating',
-      'Three-course onboard dining',
-      'Sunset welcome reception',
-      'Concierge support',
+      'Deluxe Pullman suite cabin',
+      'Full onboard fine dining & drinks',
+      'Sunset welcome champagne reception',
+      'Private station lounge access',
+      '24/7 Dedicated concierge',
     ],
-    cta: 'Choose Voyager',
+    cta: 'Reserve Voyager',
   },
   {
-    name: 'Atelier',
+    name: 'Grand Atelier',
     tagline: 'For the seasoned aesthete',
-    price: '€4,290',
+    price: '$5,950',
     cadence: 'per journey',
     description:
-      'Our flagship experience. Multi-route grand tours with private lounges and bespoke moments.',
+      'Our flagship experience. Multi-route grand tours with private suites and bespoke moments.',
     features: [
       'Up to three connected routes',
-      'Private cabin suite',
-      'Chef-curated tasting menu',
-      'Private lounge access',
-      'Personal travel curator',
-      'Bespoke cultural excursions',
-      'Premium photography service',
+      'Private double suite with en-suite',
+      'Chef tasting menu & wine pairing',
+      'Private station lounge access',
+      'Personal travel curator & steward',
+      'Bespoke off-train cultural tours',
+      'Private chauffeur ground transfers',
     ],
-    cta: 'Choose Atelier',
+    cta: 'Reserve Atelier',
     highlight: true,
     badge: 'Most popular',
   },
   {
-    name: 'Maison',
-    tagline: 'For the connoisseur',
+    name: 'Maison Private Charter',
+    tagline: 'For absolute exclusivity',
     price: 'Bespoke',
     cadence: 'tailored',
     description:
-      'A privately commissioned journey. Routes, cabins, and timing crafted entirely around you.',
+      'A privately commissioned journey. Carriage, culinary team, and schedule crafted entirely around you.',
     features: [
-      'Fully custom itinerary',
-      'Privately reserved carriage',
-      'Personal chef on board',
-      'White-glove ground service',
-      'Couture wardrobe styling',
-      'Dedicated journey designer',
-      'Unlimited route flexibility',
+      'Fully custom itinerary & route control',
+      'Privately reserved carriage charter',
+      'Personal executive chef on board',
+      'White-glove helicopter & ground transfers',
+      'Private in-suite spa & wellness',
+      'Dedicated master journey designer',
+      'Unlimited route & schedule flexibility',
     ],
-    cta: 'Speak to Atelier',
+    cta: 'Commission Maison',
   },
 ];
 
 const featureMatrix = [
-  { feature: 'Curated routes per journey', voyager: '1', atelier: 'Up to 3', maison: 'Unlimited' },
-  { feature: 'Private cabin suite', voyager: false, atelier: true, maison: true },
-  { feature: 'Chef-curated tasting menu', voyager: false, atelier: true, maison: true },
-  { feature: 'Personal travel curator', voyager: false, atelier: true, maison: true },
-  { feature: 'Privately reserved carriage', voyager: false, atelier: false, maison: true },
-  { feature: 'Couture wardrobe styling', voyager: false, atelier: false, maison: true },
-  { feature: 'Concierge support', voyager: '24/7', atelier: '24/7', maison: 'Dedicated' },
-  { feature: 'Photography service', voyager: false, atelier: true, maison: true },
-  { feature: 'Cultural excursions', voyager: 'Group', atelier: 'Bespoke', maison: 'Bespoke' },
+  { feature: 'Curated routes per journey', voyager: '1 Route', atelier: 'Up to 3 Routes', maison: 'Unlimited' },
+  { feature: 'Private cabin suite with en-suite', voyager: false, atelier: true, maison: true },
+  { feature: 'Chef-curated tasting menu & pairings', voyager: false, atelier: true, maison: true },
+  { feature: 'Personal travel curator & butler', voyager: false, atelier: true, maison: true },
+  { feature: 'Privately reserved carriage charter', voyager: false, atelier: false, maison: true },
+  { feature: 'Private chauffeur & helicopter transfers', voyager: false, atelier: 'Chauffeur', maison: 'Chauffeur & Helicopter' },
+  { feature: 'Concierge support', voyager: '24/7', atelier: '24/7 Priority', maison: 'Dedicated Master Curator' },
+  { feature: 'Private off-train cultural excursions', voyager: 'Group', atelier: 'Bespoke Private', maison: 'Tailored Private' },
+  { feature: 'In-suite spa & wellness treatments', voyager: false, atelier: false, maison: true },
 ];
 
 const pricingTestimonials = [
   {
     quote:
-      'The Atelier package was worth every euro — the private lounge and chef-curated menu turned a train ride into the most memorable week of my year.',
+      'The Grand Atelier package was worth every dollar — the private suite and chef-curated tasting menu turned a train journey into the most memorable week of my life.',
     name: 'Sofia Albrecht',
-    plan: 'Atelier · 2024',
+    plan: 'Grand Atelier · 2025',
     initial: 'S',
     color: '#D4A574',
   },
   {
     quote:
-      'Vistara understands what luxury actually means. It isn\'t excess. It\'s deliberate, curated, and quietly beautiful from the first moment to the last.',
+      'Aetheria understands what luxury actually means. It isn\'t excess. It\'s deliberate, curated, and quietly beautiful from the first moment to the last.',
     name: 'Hiroshi Tanaka',
-    plan: 'Maison · 2024',
+    plan: 'Maison Charter · 2025',
     initial: 'H',
     color: '#7BA3C4',
   },
@@ -111,15 +111,15 @@ const pricingTestimonials = [
 const faqs = [
   {
     q: 'How far in advance should I book?',
-    a: 'Atelier and Maison journeys typically book 4–6 months in advance. Voyager departures may have closer availability. Our concierge can advise on optimal windows for specific routes and seasons.',
+    a: 'Grand Atelier and Maison Private Charter journeys typically book 4–6 months in advance. Voyager departures may have closer availability. Our concierge can advise on optimal windows for specific routes and seasons.',
   },
   {
     q: 'Is travel insurance included?',
-    a: 'Comprehensive travel and medical coverage is included with every Atelier and Maison journey. Voyager travelers receive a partner insurance discount and can opt in at booking.',
+    a: 'Comprehensive travel and medical coverage is included with every Grand Atelier and Maison journey. Voyager guests receive a partner insurance discount and can opt in at booking.',
   },
   {
     q: 'Can I customize a Voyager journey?',
-    a: 'Voyager packages are fixed for consistency and value. For tailored itineraries, we recommend the Atelier package or a Maison commission, both of which include personal curation.',
+    a: 'Voyager packages are structured for classic single-route experiences. For tailored itineraries, we recommend the Grand Atelier package or a Maison Private Charter, both of which include personal curation.',
   },
   {
     q: 'What is your cancellation policy?',
@@ -127,11 +127,11 @@ const faqs = [
   },
   {
     q: 'Do you accommodate dietary requirements?',
-    a: 'Always. Every onboard chef tailors menus to dietary needs and preferences. Please share requirements at booking — we treat this as central to your experience, never an afterthought.',
+    a: 'Always. Every onboard chef tailors menus to individual dietary needs and preferences. Please share requirements at booking — we treat culinary preferences as central to your journey.',
   },
   {
     q: 'Are children welcome on board?',
-    a: 'Children aged 12 and above are welcome on Voyager and Atelier journeys. Maison commissions can be designed entirely around family travel, including younger children, with bespoke programming.',
+    a: 'Guests aged 12 and above are welcome on Voyager Suite and Grand Atelier journeys. Maison Private Charters can be designed entirely around family travel with tailored programming.',
   },
 ];
 

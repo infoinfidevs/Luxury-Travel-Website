@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+.vercel
+app.rar
+public/images/logo-backup.png
+public/images/logo-gold.png

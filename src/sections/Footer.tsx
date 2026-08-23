@@ -403,11 +403,11 @@ export default function Footer() {
             <div className="flex items-center gap-3">
               <img
                 src="/images/logo.png"
-                alt="Vistara Journeys"
+                alt="Aetheria Journeys"
                 style={{
                   height: 'clamp(72px, 7vw, 96px)',
                   width: 'auto',
-                  filter: 'drop-shadow(0 6px 22px rgba(0, 0, 0, 0.55))',
+                  filter: 'drop-shadow(0 6px 26px rgba(212, 165, 116, 0.45))',
                 }}
                 draggable={false}
               />
@@ -690,7 +690,7 @@ export default function Footer() {
               color: 'rgba(247, 241, 232, 0.4)',
             }}
           >
-            © {new Date().getFullYear()} Vistara Journeys. All rights reserved.
+            © {new Date().getFullYear()} Aetheria Journeys. All rights reserved.
           </span>
 
           {/* Right: mountain art */}
